@@ -1,0 +1,190 @@
+2025-04-28 00:58:33,042 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 00:58:33,043 - __main__ - INFO - Running task once for testing
+2025-04-28 00:58:33,043 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 00:58:33,043 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 00:58:34,340 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 00:58:34,822 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 00:58:34,981 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 00:58:35,404 - WDM - INFO - WebDriver version 135.0.7049.114 selected
+2025-04-28 00:58:35,408 - WDM - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/135.0.7049.114/win32/chromedriver-win32.zip
+2025-04-28 00:58:35,409 - WDM - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/135.0.7049.114/win32/chromedriver-win32.zip
+2025-04-28 00:58:35,574 - WDM - INFO - Driver downloading response is 200
+2025-04-28 00:58:48,848 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 00:58:49,517 - WDM - INFO - Driver has been saved in cache [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114]
+2025-04-28 00:58:51,099 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 00:59:03,456 - __main__ - INFO - Found menu image URL: https://content.kku.edu.tr/Content/anasayfa/images/logo.png?format=webp&height=250
+2025-04-28 00:59:03,456 - __main__ - INFO - Downloading image from https://content.kku.edu.tr/Content/anasayfa/images/logo.png?format=webp&height=250
+2025-04-28 00:59:03,930 - __main__ - INFO - Extracted menu for 28.04.2025
+2025-04-28 00:59:03,930 - __main__ - INFO - Full menu image saved at C:\Users\manas\AppData\Local\Temp\full_menu.png
+2025-04-28 00:59:03,930 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 00:59:05,103 - __main__ - ERROR - Error sending email: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-4409d2a0e7esm138769905e9.10 - gsmtp')
+2025-04-28 00:59:05,104 - __main__ - ERROR - Failed to complete daily task
+2025-04-28 01:03:17,515 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:03:17,516 - __main__ - INFO - Running task once for testing
+2025-04-28 01:03:17,517 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:03:17,517 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:03:18,760 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:03:18,966 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:03:19,284 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:03:20,445 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:03:35,673 - __main__ - INFO - Found menu image URL: https://content.kku.edu.tr/Content/anasayfa/images/logo.png?format=webp&height=250
+2025-04-28 01:03:35,693 - __main__ - INFO - Downloading image from https://content.kku.edu.tr/Content/anasayfa/images/logo.png?format=webp&height=250
+2025-04-28 01:03:35,968 - __main__ - INFO - Extracted menu for 28.04.2025
+2025-04-28 01:03:35,970 - __main__ - INFO - Full menu image saved at C:\Users\manas\AppData\Local\Temp\full_menu.png
+2025-04-28 01:03:35,970 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 01:03:38,048 - __main__ - INFO - Email sent successfully to manasalperen@gmail.com
+2025-04-28 01:03:38,050 - __main__ - INFO - Daily task completed successfully
+2025-04-28 01:07:11,020 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:07:11,021 - __main__ - INFO - Running task once for testing
+2025-04-28 01:07:11,021 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:07:11,022 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:07:12,181 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:07:12,353 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:07:12,521 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:07:13,680 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:07:49,686 - __main__ - INFO - Could not find menu image, taking screenshot of the page
+2025-04-28 01:07:52,121 - __main__ - INFO - Loading image from local file: C:\Users\manas\AppData\Local\Temp\yemekhane_page.png
+2025-04-28 01:07:52,570 - __main__ - INFO - Enhanced menu image for 28.04.2025 saved at C:\Users\manas\AppData\Local\Temp\daily_menu.png
+2025-04-28 01:07:52,571 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 01:07:55,828 - __main__ - INFO - Email sent successfully to manasalperen@gmail.com
+2025-04-28 01:07:55,828 - __main__ - INFO - Daily task completed successfully
+2025-04-28 01:14:36,442 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:14:36,442 - __main__ - INFO - Running task once for testing
+2025-04-28 01:14:36,443 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:14:36,444 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:14:37,615 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:14:37,846 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:14:38,014 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:14:39,160 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:14:47,642 - __main__ - INFO - Could not find menu image, taking screenshot of the page
+2025-04-28 01:14:50,060 - __main__ - INFO - Loading image from local file: C:\Users\manas\AppData\Local\Temp\yemekhane_page.png
+2025-04-28 01:14:50,237 - __main__ - INFO - Running OCR on the menu image...
+2025-04-28 01:14:55,348 - __main__ - INFO - OCR text saved to C:\Users\manas\AppData\Local\Temp\menu_ocr.txt
+2025-04-28 01:14:55,349 - __main__ - INFO - Found date pattern: 28 Nisan 2025 Pazartesi
+2025-04-28 01:14:55,391 - __main__ - INFO - Formatted menu image saved at C:\Users\manas\AppData\Local\Temp\formatted_menu.png
+2025-04-28 01:14:55,396 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 01:15:00,639 - __main__ - INFO - Email sent successfully to manasalperen@gmail.com
+2025-04-28 01:15:00,641 - __main__ - INFO - Daily task completed successfully
+2025-04-28 01:18:55,488 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:18:55,490 - __main__ - INFO - Running task once for testing
+2025-04-28 01:18:55,490 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:18:55,490 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:18:56,684 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:18:56,864 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:18:57,029 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:18:58,282 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:19:06,847 - __main__ - INFO - Could not find menu image, taking screenshot of the page
+2025-04-28 01:19:09,316 - __main__ - INFO - Loading image from local file: C:\Users\manas\AppData\Local\Temp\yemekhane_page.png
+2025-04-28 01:19:09,500 - __main__ - INFO - Extracting menu for 28.04.2025 (Pazartesi)
+2025-04-28 01:19:11,481 - __main__ - INFO - OCR text saved to C:\Users\manas\AppData\Local\Temp\menu_ocr.txt
+2025-04-28 01:19:11,783 - __main__ - INFO - Formatted menu image saved at C:\Users\manas\AppData\Local\Temp\formatted_menu.png
+2025-04-28 01:19:11,785 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 01:19:15,436 - __main__ - INFO - Email sent successfully to manasalperen@gmail.com
+2025-04-28 01:19:15,438 - __main__ - INFO - Daily task completed successfully
+2025-04-28 01:20:42,228 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:20:42,229 - __main__ - INFO - Running task once for testing
+2025-04-28 01:20:42,230 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:20:42,230 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:20:43,487 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:20:43,688 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:20:43,870 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:20:45,021 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:20:53,973 - __main__ - INFO - Could not find menu image, taking screenshot of the page
+2025-04-28 01:20:56,404 - __main__ - INFO - Loading image from local file: C:\Users\manas\AppData\Local\Temp\yemekhane_page.png
+2025-04-28 01:20:56,627 - __main__ - INFO - Extracting menu for 28.04.2025 (Pazartesi)
+2025-04-28 01:20:58,630 - __main__ - INFO - OCR text saved to C:\Users\manas\AppData\Local\Temp\menu_ocr.txt
+2025-04-28 01:20:58,920 - __main__ - INFO - Formatted menu image saved at C:\Users\manas\AppData\Local\Temp\formatted_menu.png
+2025-04-28 01:20:58,921 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 01:21:01,651 - __main__ - INFO - Email sent successfully to manasalperen@gmail.com
+2025-04-28 01:21:01,652 - __main__ - INFO - Daily task completed successfully
+2025-04-28 01:23:29,805 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:23:29,806 - __main__ - INFO - Running task once for testing
+2025-04-28 01:23:29,807 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:23:29,807 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:23:31,067 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:23:31,251 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:23:31,409 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:23:32,606 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:23:48,679 - __main__ - INFO - Could not find menu image, taking screenshot of the page
+2025-04-28 01:23:51,126 - __main__ - INFO - Loading image from local file: C:\Users\manas\AppData\Local\Temp\yemekhane_page.png
+2025-04-28 01:23:51,308 - __main__ - INFO - Extracting menu for 28.04.2025 (Pazartesi)
+2025-04-28 01:23:55,793 - __main__ - INFO - OCR text saved to C:\Users\manas\AppData\Local\Temp\menu_ocr.txt
+2025-04-28 01:23:55,794 - __main__ - INFO - Successfully extracted menu text using OCR
+2025-04-28 01:23:55,828 - __main__ - INFO - Formatted menu image saved at C:\Users\manas\AppData\Local\Temp\formatted_menu.png
+2025-04-28 01:23:55,966 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 01:24:07,425 - __main__ - INFO - Email sent successfully to manasalperen@gmail.com
+2025-04-28 01:24:07,427 - __main__ - INFO - Daily task completed successfully
+2025-04-28 01:31:16,104 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:31:16,104 - __main__ - INFO - Running task once for testing
+2025-04-28 01:31:16,105 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:31:16,106 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:31:17,447 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:31:17,617 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:31:17,775 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:31:19,006 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:31:30,253 - __main__ - INFO - Could not find menu image, taking screenshot of the page
+2025-04-28 01:31:32,726 - __main__ - INFO - Loading image from local file: C:\Users\manas\AppData\Local\Temp\yemekhane_page.png
+2025-04-28 01:31:32,916 - __main__ - INFO - Extracting menu for 28.04.2025 (Pazartesi)
+2025-04-28 01:31:39,374 - __main__ - INFO - OCR text saved to C:\Users\manas\AppData\Local\Temp\menu_ocr.txt
+2025-04-28 01:31:39,374 - __main__ - INFO - Found date pattern: 28 Nisan 2025 Pazartesi
+2025-04-28 01:31:39,376 - __main__ - INFO - Successfully extracted menu text from OCR
+2025-04-28 01:31:39,377 - __main__ - INFO - Successfully extracted menu text using OCR
+2025-04-28 01:31:39,471 - __main__ - INFO - Formatted menu image saved at C:\Users\manas\AppData\Local\Temp\formatted_menu.png
+2025-04-28 01:31:39,612 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 01:31:46,390 - __main__ - INFO - Email sent successfully to manasalperen@gmail.com
+2025-04-28 01:31:46,392 - __main__ - INFO - Daily task completed successfully
+2025-04-28 01:46:45,138 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:46:45,138 - __main__ - INFO - Running task once for testing
+2025-04-28 01:46:45,139 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:46:45,139 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:46:46,362 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:46:46,534 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:46:46,696 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:46:47,966 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:46:58,962 - __main__ - INFO - Could not find menu image, taking screenshot of the page
+2025-04-28 01:47:01,557 - __main__ - INFO - Loading image from local file: C:\Users\manas\AppData\Local\Temp\yemekhane_page.png
+2025-04-28 01:47:01,689 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 01:47:01,690 - __main__ - ERROR - Error sending email: expected str, bytes or os.PathLike object, not NoneType
+2025-04-28 01:47:01,690 - __main__ - ERROR - Failed to complete daily task
+2025-04-28 01:49:02,021 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:49:02,021 - __main__ - INFO - Running task once for testing
+2025-04-28 01:49:02,022 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:49:02,022 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:49:03,515 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:49:03,706 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:49:03,867 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:49:05,087 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:49:17,288 - __main__ - INFO - Could not find menu image, taking screenshot of the page
+2025-04-28 01:49:19,783 - __main__ - INFO - Loading image from local file: C:\Users\manas\AppData\Local\Temp\yemekhane_page.png
+2025-04-28 01:49:19,784 - __main__ - ERROR - Error downloading image: name 'Image' is not defined
+2025-04-28 01:49:19,785 - __main__ - ERROR - Could not download menu image
+2025-04-28 01:50:20,611 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:50:20,612 - __main__ - INFO - Running task once for testing
+2025-04-28 01:50:20,612 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:50:20,613 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:50:21,998 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:50:22,216 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:50:22,465 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:50:23,639 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:50:44,786 - __main__ - INFO - Could not find menu image, taking screenshot of the page
+2025-04-28 01:50:47,257 - __main__ - INFO - Loading image from local file: C:\Users\manas\AppData\Local\Temp\yemekhane_page.png
+2025-04-28 01:50:47,565 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 01:50:56,018 - __main__ - INFO - Email sent successfully to manasalperen@gmail.com
+2025-04-28 01:50:56,020 - __main__ - INFO - Daily task completed successfully
+2025-04-28 01:52:55,289 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-04-28 01:52:55,289 - __main__ - INFO - Running task once for testing
+2025-04-28 01:52:55,290 - __main__ - INFO - Starting daily menu extraction task
+2025-04-28 01:52:55,290 - WDM - INFO - ====== WebDriver manager ======
+2025-04-28 01:52:56,630 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:52:56,807 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-28 01:52:56,980 - WDM - INFO - Driver [C:\Users\manas\.wdm\drivers\chromedriver\win64\135.0.7049.114\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-28 01:52:58,182 - __main__ - INFO - Accessing the cafeteria website...
+2025-04-28 01:53:10,753 - __main__ - INFO - Could not find menu image, taking screenshot of the page
+2025-04-28 01:53:13,194 - __main__ - INFO - Loading image from local file: C:\Users\manas\AppData\Local\Temp\yemekhane_page.png
+2025-04-28 01:53:13,453 - __main__ - INFO - Preparing to send email for 28.04.2025
+2025-04-28 01:53:19,410 - __main__ - INFO - Email sent successfully to manasalperen@gmail.com
+2025-04-28 01:53:19,412 - __main__ - INFO - Daily task completed successfully
+2025-08-05 12:40:26,162 - __main__ - INFO - Starting KKU Yemekhane Menu Bot
+2025-08-05 12:40:26,164 - __main__ - INFO - Scheduled daily task to run at 08:00
+2025-08-05 12:40:26,164 - __main__ - INFO - Bot is running. Press Ctrl+C to exit.
+2025-08-05 12:41:05,682 - __main__ - INFO - Bot stopped by user
